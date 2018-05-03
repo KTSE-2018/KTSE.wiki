@@ -69,6 +69,7 @@ As you can see, the arguments required for `drawImage` are rather verbose. In or
 7) height to start drawing the sprite on the canvas,
 8) width of the drawn sprite (in case you want to enlargen it),
 9) height of the drawn sprite (in case you want to enlargen it)
+
 )
 
 https://www.youtube.com/watch?v=aXtxWL3Xr-A (watch from about 3 minutes if you want an audio explanation of the above)
