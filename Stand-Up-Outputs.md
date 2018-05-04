@@ -78,7 +78,7 @@ Once we have this, we can move onto a TDD approach
 |Refactored code|Animated sprite<br>- Basic<br>- Dynamic (Nice to have)||
 
 ### Friday
-
+#### Morning
 |Completed Y'day|To Do Today|Blockers|
 |---------------|-----------|--------|
 |Collision<br>- Logic code<br>- Tests<br>- Refactored|Explain collision logic||
@@ -89,6 +89,15 @@ Once we have this, we can move onto a TDD approach
 ||Update README||
 ||Do we need a Movement class?||
 ||Write up stand up and retro outputs||
+
+#### Afternoon Catch Up
+
+|Done Today|To Do Today|Issues|
+|----------|-----------|-------|
+|Model of collision logic|Fix up interaction code|Wall bug with adjacent objects|
+|Background with objects|TDD dialogue box||
+|Basic interaction code|Catch up with Alfie re Game Bar||
+|An awesome initial game|||
 
 ----------------
 ## Week 2
