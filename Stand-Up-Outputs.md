@@ -4,6 +4,21 @@
 
 ### Monday - Project Kick Off
 
+Team meeting to come up with idea for project. Outputs below. Click image to view larger version.
+
+**_First round of ideas_**
+
+<img src="https://github.com/KTSE-2018/KTSE/blob/master/wiki_images/pko_1.jpg" width="500px">
+
+**_Downselected ideas_**
+
+<img src="https://github.com/KTSE-2018/KTSE/blob/master/wiki_images/pko_2.jpg" width="500px">
+
+**_Final idea & MVP_**
+
+<img src="https://github.com/KTSE-2018/KTSE/blob/master/wiki_images/pko_3.jpg" width="500px">
+
+
 
 ### Tuesday
 #### Morning
